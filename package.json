@@ -1,13 +1,43 @@
 {
   "name": "dockerize",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "version": "0.1.0",
+  "description": "Detect your project's stack and generate a Dockerfile, .dockerignore and docker-compose.yml",
+  "type": "module",
+  "bin": {
+    "dockerize": "dist/cli.js"
   },
-  "keywords": [],
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "docker",
+    "dockerfile",
+    "docker-compose",
+    "cli",
+    "generator",
+    "node",
+    "python",
+    "go"
+  ],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^15.1.0",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^7.0.2",
+    "vitest": "^3.2.7"
+  }
 }
