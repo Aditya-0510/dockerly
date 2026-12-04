@@ -36,6 +36,14 @@
     "monorepo"
   ],
   "author": "K L N Sai Aditya",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditya-0510/dockerize.git"
+  },
+  "homepage": "https://github.com/Aditya-0510/dockerize#readme",
+  "bugs": {
+    "url": "https://github.com/Aditya-0510/dockerize/issues"
+  },
   "license": "MIT",
   "dependencies": {
     "commander": "^12.1.0",
