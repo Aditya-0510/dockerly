@@ -1,7 +1,7 @@
 {
   "name": "@saiaditya10/dockerly",
-  "version": "0.1.0",
-  "description": "Detect your project's stack and generate a Dockerfile, .dockerignore and docker-compose.yml",
+  "version": "0.2.0",
+  "description": "Detect your project's stack (Node.js, Python, Go, Java) and generate a production Dockerfile, .dockerignore and docker-compose.yml",
   "type": "module",
   "bin": {
     "dockerly": "dist/cli.js"
@@ -16,6 +16,7 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "test": "vitest run",
+    "smoke": "npm run build && node scripts/smoke.mjs",
     "prepublishOnly": "npm run build && npm test"
   },
   "keywords": [
@@ -26,12 +27,18 @@
     "generator",
     "node",
     "python",
-    "go"
+    "go",
+    "java",
+    "spring-boot",
+    "nextjs",
+    "fastapi",
+    "django",
+    "monorepo"
   ],
   "author": "K L N Sai Aditya",
   "license": "MIT",
   "dependencies": {
-    "commander": "^15.1.0",
+    "commander": "^12.1.0",
     "prompts": "^2.4.2"
   },
   "devDependencies": {
