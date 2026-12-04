@@ -1,7 +1,6 @@
 # dockerly
 
 [![npm version](https://img.shields.io/npm/v/@saiaditya10/dockerly)](https://www.npmjs.com/package/@saiaditya10/dockerly)
-[![npm downloads](https://img.shields.io/npm/dm/@saiaditya10/dockerly)](https://www.npmjs.com/package/@saiaditya10/dockerly)
 [![CI](https://github.com/Aditya-0510/dockerly/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditya-0510/dockerly/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/@saiaditya10/dockerly)](LICENSE)
 
