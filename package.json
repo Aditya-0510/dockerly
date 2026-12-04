@@ -1,6 +1,6 @@
 {
   "name": "@saiaditya10/dockerly",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Detect your project's stack (Node.js, Python, Go, Java) and generate a production Dockerfile, .dockerignore and docker-compose.yml",
   "type": "module",
   "bin": {
@@ -38,11 +38,11 @@
   "author": "K L N Sai Aditya",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Aditya-0510/dockerize.git"
+    "url": "git+https://github.com/Aditya-0510/dockerly.git"
   },
-  "homepage": "https://github.com/Aditya-0510/dockerize#readme",
+  "homepage": "https://github.com/Aditya-0510/dockerly#readme",
   "bugs": {
-    "url": "https://github.com/Aditya-0510/dockerize/issues"
+    "url": "https://github.com/Aditya-0510/dockerly/issues"
   },
   "license": "MIT",
   "dependencies": {
