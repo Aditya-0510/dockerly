@@ -1,10 +1,10 @@
-# dockerize
+# dockerly
 
 Detects your project's stack (Node.js, Python, Go) and generates a `Dockerfile`, `.dockerignore` and `docker-compose.yml`.
 
 ```bash
-npx dockerize            # run in the project directory
-npx dockerize ./api --dry-run
+npx @saiaditya10/dockerly            # run in the project directory
+npx @saiaditya10/dockerly ./api --dry-run
 ```
 
 | Flag | Description |

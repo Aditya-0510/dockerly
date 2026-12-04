@@ -1,10 +1,10 @@
 {
-  "name": "dockerize",
+  "name": "@saiaditya10/dockerly",
   "version": "0.1.0",
   "description": "Detect your project's stack and generate a Dockerfile, .dockerignore and docker-compose.yml",
   "type": "module",
   "bin": {
-    "dockerize": "dist/cli.js"
+    "dockerly": "dist/cli.js"
   },
   "files": [
     "dist"
@@ -28,7 +28,7 @@
     "python",
     "go"
   ],
-  "author": "",
+  "author": "K L N Sai Aditya",
   "license": "MIT",
   "dependencies": {
     "commander": "^15.1.0",

@@ -18,7 +18,7 @@ interface Opts {
 
 const program = new Command();
 program
-  .name("dockerize")
+  .name("dockerly")
   .description("Detect your project's stack and generate Docker files")
   .argument("[dir]", "project directory", ".")
   .option("--dry-run", "print generated files instead of writing them")

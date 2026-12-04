@@ -7,7 +7,7 @@ import { generateDockerfile } from "../src/generate/dockerfile.js";
 import { generateCompose } from "../src/generate/compose.js";
 
 function project(files: Record<string, string>): string {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "dockerize-"));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "dockerly-"));
   for (const [n, c] of Object.entries(files)) {
     fs.mkdirSync(path.dirname(path.join(dir, n)), { recursive: true });
     fs.writeFileSync(path.join(dir, n), c);
