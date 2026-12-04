@@ -1,6 +1,6 @@
 {
   "name": "@saiaditya10/dockerly",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Detect your project's stack (Node.js, Python, Go, Java) and generate a production Dockerfile, .dockerignore and docker-compose.yml",
   "type": "module",
   "bin": {
