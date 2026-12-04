@@ -22,3 +22,19 @@ export function readJson<T = any>(dir: string, ...p: string[]): T | undefined {
     return undefined;
   }
 }
+
+/** First of `files` (relative to dir) that exists. */
+export function findFirst(dir: string, files: string[]): string | undefined {
+  return files.find((f) => exists(dir, f));
+}
+
+export function subdirs(dir: string): string[] {
+  try {
+    return fs
+      .readdirSync(dir, { withFileTypes: true })
+      .filter((e) => e.isDirectory())
+      .map((e) => e.name);
+  } catch {
+    return [];
+  }
+}
